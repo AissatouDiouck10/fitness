@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone - Salle de Fitness Premium</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="bi bi-lightning-charge-fill"></i> FitZone</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#apropos">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galerie">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tarifs">Tarifs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <button class="btn btn-primary ms-3" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'inscrire</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="accueil" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center hero-content">
+                    <h1 class="display-3 fw-bold mb-4 animate-fade-in">Transformez Votre Corps</h1>
+                    <p class="lead mb-5 animate-fade-in-delay">La salle de fitness premium pour hommes et femmes. Équipements de pointe, coaching personnalisé, résultats garantis.</p>
+                    <div class="animate-fade-in-delay-2">
+                        <a href="#tarifs" class="btn btn-primary btn-lg me-3"><i class="bi bi-rocket-takeoff"></i> Commencer Maintenant</a>
+                        <a href="#galerie" class="btn btn-outline-light btn-lg"><i class="bi bi-play-circle"></i> Voir la Galerie</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator"><i class="bi bi-chevron-down"></i></div>
+    </section>
+
+    <section class="stats-section py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4 mb-md-0">
+                    <div class="stat-item">
+                        <i class="bi bi-people-fill stat-icon"></i>
+                        <h3 class="counter" data-target="5000">0</h3>
+                        <p>Membres Actifs</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4 mb-md-0">
+                    <div class="stat-item">
+                        <i class="bi bi-award-fill stat-icon"></i>
+                        <h3 class="counter" data-target="15">0</h3>
+                        <p>Années d'Expérience</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <i class="bi bi-trophy-fill stat-icon"></i>
+                        <h3 class="counter" data-target="200">0</h3>
+                        <p>Coachs Certifiés</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <i class="bi bi-star-fill stat-icon"></i>
+                        <h3><span class="counter" data-target="98">0</span>%</h3>
+                        <p>Satisfaction Client</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="apropos" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800" alt="Fitness" class="img-fluid rounded shadow-lg">
+                        <div class="about-badge"><i class="bi bi-check-circle-fill"></i><span>Certifié Premium</span></div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <span class="badge bg-primary mb-3">À PROPOS DE NOUS</span>
+                    <h2 class="display-5 fw-bold mb-4">Votre Partenaire Fitness de Confiance</h2>
+                    <p class="lead mb-4">Depuis 15 ans, FitZone est la référence en matière de fitness et de bien-être. Nous offrons un environnement inclusif pour hommes et femmes de tous niveaux.</p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item"><i class="bi bi-check-circle-fill text-primary"></i><span>Équipements dernière génération</span></div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item"><i class="bi bi-check-circle-fill text-primary"></i><span>Coachs professionnels certifiés</span></div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item"><i class="bi bi-check-circle-fill text-primary"></i><span>Programmes personnalisés</span></div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item"><i class="bi bi-check-circle-fill text-primary"></i><span>Horaires flexibles 24/7</span></div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-lg mt-3">Rejoignez-nous <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-primary mb-3">NOS SERVICES</span>
+                <h2 class="display-5 fw-bold">Des Services Complets Pour Tous</h2>
+                <p class="lead text-muted">Découvrez notre gamme complète de services adaptés à vos objectifs</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="bi bi-heart-pulse-fill"></i></div>
+                        <h4>Cardio Training</h4>
+                        <p>Tapis de course, vélos, elliptiques et rameurs de dernière génération.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2 text-primary"></i> Équipements connectés</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Programmes variés</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Suivi de performance</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+                        <h4>Musculation</h4>
+                        <p>Zone complète avec poids libres, machines guidées et espace fonctionnel.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2 text-primary"></i> Machines professionnelles</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Poids libres variés</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Coaching personnalisé</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="bi bi-people-fill"></i></div>
+                        <h4>Cours Collectifs</h4>
+                        <p>Yoga, Pilates, Zumba, CrossFit et plus encore pour tous les niveaux.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2 text-primary"></i> 50+ cours par semaine</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Instructeurs certifiés</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Ambiance motivante</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="bi bi-person-badge-fill"></i></div>
+                        <h4>Coaching Personnel</h4>
+                        <p>Accompagnement individuel avec des coachs experts.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2 text-primary"></i> Programme sur mesure</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Suivi nutritionnel</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Motivation garantie</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="bi bi-water"></i></div>
+                        <h4>Spa & Détente</h4>
+                        <p>Sauna, hammam et espace détente pour récupérer.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2 text-primary"></i> Sauna finlandais</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Hammam traditionnel</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Massages disponibles</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="bi bi-apple"></i></div>
+                        <h4>Nutrition</h4>
+                        <p>Conseils nutritionnels et bar à smoothies.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2 text-primary"></i> Diététicien diplômé</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Plans alimentaires</li>
+                            <li><i class="bi bi-check2 text-primary"></i> Bar healthy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="galerie" class="gallery-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge bg-primary mb-3">GALERIE</span>
+      <h2 class="display-5 fw-bold">Inspirez-vous de Nos Espaces et de Nos Membres</h2>
+      <p class="lead text-muted">Découvrez l’ambiance FitZone en images.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="img1.jpg" alt="Salle de sport moderne">
+        <div class="overlay"><span>Musculation</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="img2.jpg" alt="Cours collectif">
+        <div class="overlay"><span>Cardio</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="img3.jpg" alt="Coach sportif">
+        <div class="overlay"><span>Coaching</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="img4.jpg" alt="Espace bien-être">
+        <div class="overlay"><span>Bien-être</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="img5.jpg" alt="Membres FitZone">
+        <div class="overlay"><span>Communauté</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="img6.jpg" alt="Séance d'entraînement">
+        <div class="overlay"><span>Performance</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section id="tarifs" class="pricing-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge bg-primary mb-3">TARIFS</span>
+      <h2 class="display-5 fw-bold">Des Offres Adaptées à Vos Objectifs</h2>
+      <p class="lead text-muted">Choisissez la formule qui vous correspond le mieux.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Plan Basique -->
+      <div class="col-lg-4 col-md-6">
+        <div class="pricing-card">
+          <h4 class="plan-title">Basique</h4>
+          <div class="price"><span>15 000 F</span><small>/mois</small></div>
+          <ul class="list-unstyled mt-4 mb-4">
+            <li><i class="bi bi-check2"></i> Accès salle standard</li>
+            <li><i class="bi bi-check2"></i> Cardio & musculation</li>
+            <li><i class="bi bi-check2"></i> Vestiaires & douches</li>
+            <li class="text-muted"><i class="bi bi-x"></i> Cours collectifs</li>
+            <li class="text-muted"><i class="bi bi-x"></i> Coaching personnalisé</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-primary w-100">Choisir ce plan</a>
+        </div>
+      </div>
+
+      <!-- Plan Standard -->
+      <div class="col-lg-4 col-md-6">
+        <div class="pricing-card popular">
+          <div class="badge-popular">Populaire</div>
+          <h4 class="plan-title">Standard</h4>
+          <div class="price"><span>25 000 F</span><small>/mois</small></div>
+          <ul class="list-unstyled mt-4 mb-4">
+            <li><i class="bi bi-check2"></i> Accès complet 24/7</li>
+            <li><i class="bi bi-check2"></i> Cours collectifs illimités</li>
+            <li><i class="bi bi-check2"></i> Coachs certifiés</li>
+            <li><i class="bi bi-check2"></i> Vestiaires premium</li>
+            <li class="text-muted"><i class="bi bi-x"></i> Spa & détente</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary w-100">Choisir ce plan</a>
+        </div>
+      </div>
+
+      <!-- Plan Premium -->
+      <div class="col-lg-4 col-md-6 mx-auto">
+        <div class="pricing-card">
+          <h4 class="plan-title">Premium</h4>
+          <div class="price"><span>40 000 F</span><small>/mois</small></div>
+          <ul class="list-unstyled mt-4 mb-4">
+            <li><i class="bi bi-check2"></i> Accès illimité 24/7</li>
+            <li><i class="bi bi-check2"></i> Coaching personnel</li>
+            <li><i class="bi bi-check2"></i> Spa, hammam & sauna</li>
+            <li><i class="bi bi-check2"></i> Nutrition & suivi</li>
+            <li><i class="bi bi-check2"></i> Séances exclusives VIP</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-primary w-100">Choisir ce plan</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="contact-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="badge bg-primary mb-3">CONTACT</span>
+      <h2 class="display-5 fw-bold">Entrons en Contact</h2>
+      <p class="lead text-muted">Nous serons ravis de répondre à vos questions ou de planifier une séance d’essai.</p>
+    </div>
+
+    <div class="row align-items-start">
+      <!-- Formulaire -->
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <form action="https://formspree.io/f/yourformid" method="POST" class="contact-form p-4 shadow-lg rounded">
+          <div class="mb-3">
+            <label for="name" class="form-label">Nom complet</label>
+            <input type="text" class="form-control" id="name" name="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Adresse e-mail</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Envoyer <i class="bi bi-send-fill"></i></button>
+        </form>
+      </div>
+
+      <!-- Coordonnées -->
+      <div class="col-lg-6">
+        <div class="contact-info p-4 rounded shadow-lg">
+          <h5 class="fw-bold mb-4 text-gradient">Nos Coordonnées</h5>
+          <p><i class="bi bi-geo-alt-fill text-primary me-2"></i> 123 Avenue du Sport, Dakar, Sénégal</p>
+          <p><i class="bi bi-telephone-fill text-primary me-2"></i> +221 77 123 45 67</p>
+          <p><i class="bi bi-envelope-fill text-primary me-2"></i> contact@fitzone.sn</p>
+
+          <h6 class="fw-bold mt-4 mb-3 text-gradient">Horaires</h6>
+          <p><i class="bi bi-clock-fill text-primary me-2"></i> Lundi - Dimanche : 6h00 - 23h00</p>
+
+          <h6 class="fw-bold mt-4 mb-3 text-gradient">Suivez-nous</h6>
+          <div class="social-icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer text-center text-white">
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-md-4 mb-4 mb-md-0">
+        <h5 class="fw-bold"><i class="bi bi-lightning-charge-fill"></i> FitZone</h5>
+        <p class="small">Votre salle de fitness premium dédiée à la performance, la santé et le bien-être.</p>
+      </div>
+
+      <div class="col-md-4 mb-4 mb-md-0">
+        <h6 class="fw-bold mb-3">Liens rapides</h6>
+        <ul class="list-unstyled">
+          <li><a href="#accueil" class="footer-link">Accueil</a></li>
+          <li><a href="#apropos" class="footer-link">À propos</a></li>
+          <li><a href="#services" class="footer-link">Services</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h6 class="fw-bold mb-3">Nous suivre</h6>
+        <div class="social-icons">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom py-3">
+    <p class="mb-0 small">© 2025 FitZone. Tous droits réservés. | Créé avec 💜 par <strong>Aissatou Diouck</strong></p>
+  </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
